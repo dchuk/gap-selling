@@ -1,0 +1,27 @@
+{
+  "name": "gap-selling",
+  "owner": {
+    "name": "franklin"
+  },
+  "metadata": {
+    "description": "A Claude Code plugin encoding Keenan's Gap Selling methodology \u2014 diagnose buyer problems, map current state to future state, quantify the gap, and close through discovery rather than pitching."
+  },
+  "plugins": [
+    {
+      "name": "gap-selling",
+      "source": "./gap-selling",
+      "version": "0.1.0",
+      "description": "A Claude Code plugin encoding Keenan's Gap Selling methodology \u2014 diagnose buyer problems, map current state to future state, quantify the gap, and close through discovery rather than pitching.",
+      "tags": [
+        "sales",
+        "gap-selling",
+        "discovery",
+        "prospecting",
+        "pipeline",
+        "objection-handling",
+        "sales-methodology",
+        "B2B"
+      ]
+    }
+  ]
+}
