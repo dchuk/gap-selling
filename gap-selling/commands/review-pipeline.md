@@ -155,5 +155,5 @@ If every field is populated with specific, quantified, deal-unique data and all 
   - `../skills/gap-selling/references/topics/problem-identification-chart.md` — the PIC as the foundation for discovery depth
   - `../skills/gap-selling/references/topics/sales-leadership.md` — running gap-selling pipeline reviews as a coaching tool
   - `../skills/gap-selling/SKILL.md` — full methodology overview and routing table
-- To run a full deal diagnostic beyond pipeline data, use the `deal-reviewer.md` agent.
-- To plan next steps for a stalled deal end-to-end, use the `deal-planner.md` agent.
+- To run a full deal diagnostic beyond pipeline data, use the [deal-reviewer](../agents/deal-reviewer.md) agent.
+- To plan next steps for a stalled deal end-to-end, use the [deal-planner](../agents/deal-planner.md) agent.

@@ -1,7 +1,7 @@
 {
   "name": "gap-selling",
   "owner": {
-    "name": "franklin"
+    "name": "dchuk"
   },
   "metadata": {
     "description": "A Claude Code plugin encoding Keenan's Gap Selling methodology \u2014 diagnose buyer problems, map current state to future state, quantify the gap, and close through discovery rather than pitching."

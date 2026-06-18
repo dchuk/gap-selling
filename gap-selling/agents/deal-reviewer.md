@@ -132,7 +132,7 @@ The 3–5 highest-impact findings from this review, in priority order:
 - **Observed:** [Specific quote or behavior from the artifact]
 - **Why it matters:** [Explanation in gap-selling terms — what gap-selling principle this violates and why it harms the deal]
 - **Fix:** [Concrete remediation step from the methodology]
-- **Reference:** `references/anti-patterns/common-selling-mistakes.md` *(or the specific reference file most relevant)*
+- **Reference:** `../skills/gap-selling/references/anti-patterns/common-selling-mistakes.md` *(or the specific reference file most relevant)*
 
 *(Repeat for each Critical finding)*
 
@@ -166,14 +166,14 @@ The 3–5 highest-impact findings from this review, in priority order:
 **Immediate next action:** [The single most important thing the seller must do right now, expressed as a concrete step — e.g., "Conduct a fresh discovery call before scheduling the demo" or "Quantify the impact of the churn problem before sending the proposal"]
 
 **Suggested commands:**
-- `commands/run-discovery.md` — if discovery is incomplete or absent
-- `commands/build-pic.md` — if no PIC exists before outreach
-- `commands/define-future-state.md` — if future state is undocumented
-- `commands/calculate-gap.md` — if the gap is unquantified
-- `commands/prepare-demo.md` — if demo planning violates the four-element framework
-- `commands/handle-objection.md` — if an objection is present and mishandled
-- `commands/craft-prospecting-message.md` — if prospecting message is self-absorbed or product-first
-- `commands/review-pipeline.md` — if this is a pipeline review artifact
+- `../commands/run-discovery.md` — if discovery is incomplete or absent
+- `../commands/build-pic.md` — if no PIC exists before outreach
+- `../commands/define-future-state.md` — if future state is undocumented
+- `../commands/calculate-gap.md` — if the gap is unquantified
+- `../commands/prepare-demo.md` — if demo planning violates the four-element framework
+- `../commands/handle-objection.md` — if an objection is present and mishandled
+- `../commands/craft-prospecting-message.md` — if prospecting message is self-absorbed or product-first
+- `../commands/review-pipeline.md` — if this is a pipeline review artifact
 
 ---
 

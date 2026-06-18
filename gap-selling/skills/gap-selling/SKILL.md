@@ -1,12 +1,6 @@
 ---
 name: gap-selling
-description: >
-  Gap Selling methodology plugin for sales professionals. Use when diagnosing buyer problems,
-  running discovery conversations, building a Problem Identification Chart (PIC), preparing
-  demos, handling objections, prospecting, managing pipeline, or reviewing deals against
-  Gap Selling principles. Triggers on phrases like 'discovery call', 'objection handling',
-  'prospect going dark', 'pipeline review', 'demo prep', 'current state', 'future state',
-  'the gap', or 'intrinsic motivation'.
+description: "Gap Selling methodology plugin for sales professionals. Use when diagnosing buyer problems, running discovery conversations, building a Problem Identification Chart (PIC), preparing demos, handling objections, prospecting, managing pipeline, or reviewing deals against Gap Selling principles. Triggers on phrases like 'discovery call', 'objection handling', 'prospect going dark', 'pipeline review', 'demo prep', 'current state', 'future state', 'the gap', or 'intrinsic motivation'."
 allowed-tools:
   - Grep
   - Glob
@@ -59,6 +53,7 @@ This plugin gives you every reference, command, and agent you need to execute Ga
 | Pipeline Management | Decision criteria, buying process mapping, 'next yes' mini-sale | [pipeline-management.md](references/patterns/pipeline-management.md) |
 | Prospecting | Best-interest prospecting, ICP from the PIC, A/B/C/D customer ranking | [prospecting.md](references/topics/prospecting.md) |
 | Problem Identification Chart (PIC) | Three-column pre-call map: Problems → Impact → Root Cause | [problem-identification-chart.md](references/topics/problem-identification-chart.md) |
+| Sales Leadership | Coaching culture, data-backed pipeline reviews, hiring for the nine gap-seller traits | [sales-leadership.md](references/topics/sales-leadership.md) |
 
 ---
 

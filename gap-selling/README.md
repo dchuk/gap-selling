@@ -7,25 +7,24 @@ A Claude Code plugin encoding Keenan's Gap Selling methodology — diagnose buye
 ## Install
 
 ```bash
-claude plugin marketplace add owner/repo
+claude plugin marketplace add dchuk/gap-selling
 claude plugin install gap-selling@gap-selling
 ```
 
-*Replace `owner/repo` with the GitHub repository after publishing with `franklin push`.*
 
 ## Commands
 
 | Command | Purpose |
 |---------|---------|
-| `/gap-selling:build-pic` | Build a Problem Identification Chart by listing the problems your product solves, the business impact of each problem... |
-| `/gap-selling:run-discovery` | Conduct a four-step Gap Selling discovery conversation (facts → problems → impact → root cause) with a prospect, usin... |
-| `/gap-selling:define-future-state` | Define the customer's desired future state by asking the two key questions, mapping technical/business/core future st... |
-| `/gap-selling:calculate-gap` | Calculate and evaluate the gap between current state and future state in concrete dollar terms, assess whether the ga... |
-| `/gap-selling:prepare-demo` | Prepare a Gap Selling demo by building a demo map from the PIC ordered by impact, selecting no more than six features... |
-| `/gap-selling:handle-objection` | Handle a sales objection using the 'I'm confused' tactic: |
-| `/gap-selling:craft-prospecting-message` | Craft a high-value prospecting message that creates intrigue (surprise, mystery, or knowledge gap), starts with the b... |
-| `/gap-selling:build-prospecting-cadence` | Build an 8–12 touch prospecting cadence across multiple channels, varying message content per touch, including a chal... |
-| `/gap-selling:review-pipeline` | Run a Gap Selling pipeline review on a deal: |
+| `/gap-selling:build-pic` | Build a Problem Identification Chart mapping problems, impact, and root causes |
+| `/gap-selling:run-discovery` | Conduct a four-step Gap Selling discovery conversation with a prospect |
+| `/gap-selling:define-future-state` | Define the customer's future state and uncover their intrinsic motivation |
+| `/gap-selling:calculate-gap` | Calculate the gap in dollar terms, assess cost-of-change, and decide to advance, widen, or walk away |
+| `/gap-selling:prepare-demo` | Prepare a Gap Selling demo by building a demo map, capping features at six, and drafting affirming questions |
+| `/gap-selling:handle-objection` | Handle a sales objection by identifying its type, holding it against the buyer's future state, and redirecting to outcome value |
+| `/gap-selling:craft-prospecting-message` | Craft a high-value prospecting message using intrigue, buyer-first framing, and the Offer−Ask=Value formula |
+| `/gap-selling:build-prospecting-cadence` | Build an 8–12 touch multi-channel prospecting cadence with problem-centric messaging |
+| `/gap-selling:review-pipeline` | Run a Gap Selling pipeline review on a deal and flag data gaps |
 
 ## Agents
 

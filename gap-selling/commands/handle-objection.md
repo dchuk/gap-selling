@@ -1,6 +1,6 @@
 ---
 description: Handle a sales objection by identifying its type, holding it against the buyer's future state, and redirecting to outcome value.
-argument-hint: "[objection type: general | too-expensive | no-budget | cant-afford]"
+argument-hint: "[objection type: general | dark | stalled | too-expensive | no-budget | cant-afford]"
 ---
 
 # Handle Objection

@@ -141,7 +141,7 @@ The **Traditional Sales Hiring Criteria** anti-pattern screens primarily on indu
 
 ## Coaching Culture vs. Selling Culture
 
-Chapter 21 ("It's Not About You") closes the book by shifting focus to the leader's role: a gap-selling leader must serve the team outward, just as a salesperson must serve the customer outward.
+The book's closing chapter ("It's Not About You") shifts focus to the leader's role: a gap-selling leader must serve the team outward, just as a salesperson must serve the customer outward.
 
 **A coaching culture** prioritizes teaching, training, motivating, and getting out of the way on game day. **A traditional selling culture** fosters fear, panic, and pressure to close at any cost — focusing inward on hitting numbers rather than outward on customer problems.
 

@@ -2,6 +2,10 @@
   "name": "gap-selling",
   "version": "0.1.0",
   "description": "A Claude Code plugin encoding Keenan's Gap Selling methodology \u2014 diagnose buyer problems, map current state to future state, quantify the gap, and close through discovery rather than pitching.",
+  "author": {
+    "name": "dchuk",
+    "email": "me@dchuk.com"
+  },
   "license": "MIT",
   "keywords": [
     "sales",
